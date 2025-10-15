@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>creator</title>
+    
+  <style>
+   
+    img {
+      border-radius: 3%;
+    }
+    #myimg {
+      display: flex;
+      justify-content: center;
+      margin-top: 5rem;
+    }
+   
+    #name {
+      color: rgb(179, 159, 68);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      font-size: 3rem;
+      margin-top: 1rem;
+    }
+    #kk {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      font-size: larger;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin-top: 3rem;
+      background-color: rgb(179, 159, 68);
+      margin-top: 0.5rem;
+      padding: 3rem;
+      padding-top: 5rem;
+      
+    }
+    #kk p {
+      width: 90%;
+      max-width: 600px;
+      line-height: 1.6;
+      margin-top:-0.5rem;
+     
+    }
+    hr {
+      height: 1.5px;
+     background-color: rgb(10, 10, 9);
+      border: none;  
+      width: 80%;
+      margin: 0.5rem auto;
+    }
+    .btnc{
+    position:fixed;
+    left:1rem;
+    bottom:1rem
+}
+button{
+    border:none;
+    background-color:rgb(165, 147, 67);
+    border-radius: 0.3rem;
+}
+
+  </style>
+ <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="myimg">
+    <img src="./asset/EDITED.jpg" width="300rem">
+  </div>
+
+  <h1 id="name">Israel O. Obeata</h1>
+  <hr>
+
+  <div id="kk">
+    <p>This is one of my first projects.</p>
+    <p>Just having fun.</p>
+    <p>A simple memory challenge built for focus, timing, and fun.</p><a href="https://github.com/israel-obeata/memory-focus-game">my github</a>
+  </div>
+  <div class="btnc"><button id="bf"><img src="./asset/arrow-left.svg" width="35rem"></button></div>
+<script>
+    document.querySelector("#bf").addEventListener("click", function() {
+     window.location.href = "./index.html";
+
+});
+</script>
+</body>
+</html>
